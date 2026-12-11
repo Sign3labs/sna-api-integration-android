@@ -1,0 +1,16 @@
+# Android sample build outputs / local config
+.gradle/
+build/
+/app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+.kotlin/
+
+# Local credentials (never commit)
+secrets.properties
+
+# Local verification artifacts
+screenshot-*.png
