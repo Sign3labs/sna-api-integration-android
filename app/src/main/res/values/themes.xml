@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash/launch theme. The Compose UI sets its own MaterialTheme at runtime; this
+         only needs to be a valid Material 3 base so the Activity has a system theme. -->
+    <style name="Theme.APIBasedSNA" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

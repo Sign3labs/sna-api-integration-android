@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Deny cleartext everywhere by default (important on Android 24–27). -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- Cleartext is allowed only for the carrier SNA gateways reached through the SNA
+         redirect; these must be called from the app over cellular. HTTPS-only hosts
+         (e.g. intelligence.sign3.in) need no entry. Add a <domain> for each new gateway. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">80.in.safr.sekuramobile.com</domain>
+        <domain includeSubdomains="true">api-csp.airtel.in</domain>
+        <domain includeSubdomains="true">v4-api-csp.airtel.in</domain>
+        <domain includeSubdomains="true">partnerapi.jio.com</domain>
+        <domain includeSubdomains="true">in-vil.ipification.com</domain>
+    </domain-config>
+</network-security-config>
